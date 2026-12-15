@@ -276,7 +276,7 @@ def load_data(file_path, modified_time):
 file_path = (
     Path(__file__).resolve().parent.parent
     / "Cleaned_Data"
-    / "olist_cleaned.csv"
+    / "olist_cleaned.csv.gz"
 )
 
 if not file_path.exists():
